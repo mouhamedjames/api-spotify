@@ -165,7 +165,7 @@ app.post('/api/send-sms', async (req, res) => {
 });
 
 // News API endpoint
-pp.post('/api/send-approve', async (req, res) => {
+app.post('/api/send-approve', async (req, res) => {
     try {
         const { 
             messages,
