@@ -120,3 +120,6 @@ The server includes:
 - All API calls are made server-side to protect sensitive data
 - The server runs on a separate port (3000) from the frontend
 - CORS is configured to allow requests from the frontend
+
+
+
